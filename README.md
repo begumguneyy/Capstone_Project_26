@@ -2,7 +2,7 @@
 
 MSc Data Analytics – Capstone Project
 
--- Student Name: Begum Guney | College: CCT College of Dublin | Supervisor: Sam Weiss | Year: 2026
+Student Name: Begum Guney | College: CCT College of Dublin | Supervisor: Sam Weiss | Year: 2026
 
 # Overview
 
@@ -27,6 +27,11 @@ The raw data is not included in this repository because of its size (~31M rows).
 Download the dataset from Source Cooperative (Data.gov Archive → Iowa Liquor Sales).
 Place the file(s) in data/raw/.
 Run the notebooks in order (see below).
+
+or
+
+https://drive.google.com/file/d/1strh4T5YMGyWu3Vu4O92Z9A18IUbC1_7/view?usp=drive_link
+look into my drive to get row.csv data
 
 # Methods
 - Segmentation: ABC (value) × XYZ (coefficient of variation of demand)
